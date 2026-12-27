@@ -1,0 +1,18 @@
+# External development files
+/include/vst/
+/etc/vstsdk/
+[Aa][Ee]ffect.h
+[Aa][Ee]ffect[xX].h
+*.proj
+*.rsrc
+
+# Build products and packages
+/build/
+*.o
+*.so
+*.media_addon
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+.DS_Store
